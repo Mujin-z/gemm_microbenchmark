@@ -1,0 +1,32 @@
+# Build outputs
+bin/
+obj/
+*.exe
+*.o
+*.obj
+
+# Generated proof logs
+proof/*.txt
+proof/*.bak
+
+# Generated results
+results/*.csv
+results/*.bin
+results/figures/
+
+# LaTeX / PDF build artifacts
+docs/*.aux
+docs/*.log
+docs/*.out
+docs/*.pdf
+docs/*.tex
+docs/*.toc
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
